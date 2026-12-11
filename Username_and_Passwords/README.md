@@ -1,4 +1,4 @@
-#UsernameAndPasswords
+# UsernameAndPasswords
 
 ## description
 this program takes usernames and passwords from a text file and puts it into a list. it then asks the user for a user name and password. if the username is not in the list it gives them an error or if the password does not match the index of the corresponding username it gives them an error
