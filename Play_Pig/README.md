@@ -1,4 +1,4 @@
-#Play Pig
+# Play Pig
 
 ## description
 this program asks the user how many player they want, then for each player it will roll two dice however many times the user wants and adds that number to their score. 
