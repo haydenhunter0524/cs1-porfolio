@@ -1,4 +1,4 @@
-#User Infromation
+# User Infromation
 
 ## description
 This code asks the user for information such as their name, address, state, etc and then puts all the information in a class and prints it out. this repeats for however many times the user wants.
